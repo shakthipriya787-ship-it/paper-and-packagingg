@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<section class="auth-section">
+  <div class="container">
+<div class="auth-card">
+      <div class="auth-back-row"><a href="index.html" class="auth-back-home"><i class="fas fa-arrow-left"></i> Back to Home</a></div>
+      <div class="auth-header">
+        
+        <h2>Create Account</h2>
+        <p>Join us and get the best packaging solutions</p>
+      </div>
+      <form id="signupForm" class="auth-form">
+        <div class="form-group">
+          <label for="signupFullName">Full Name</label>
+          <input type="text" id="signupFullName" placeholder="John Doe" pattern="[A-Za-z\s]+" title="Name should contain alphabets only" required>
+          <span class="field-error" id="signupFullNameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="signupEmail">Email Address</label>
+          <input type="email" id="signupEmail" placeholder="you@example.com" required>
+          <span class="field-error" id="signupEmailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="signupPassword">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="signupPassword" placeholder="Create a password" required>
+            <button type="button" class="toggle-password" onclick="togglePassword('signupPassword', this)" aria-label="Show password"></button>
+          </div>
+          <span class="field-error" id="signupPasswordError"></span>
+        </div>
+        <div class="form-group">
+          <label for="signupConfirm">Confirm Password</label>
+          <div class="password-wrap">
+            <input type="password" id="signupConfirm" placeholder="Confirm your password" required>
+            <button type="button" class="toggle-password" onclick="togglePassword('signupConfirm', this)" aria-label="Show password"></button>
+          </div>
+          <span class="field-error" id="signupConfirmError"></span>
+        </div>
+        <div class="form-group">
+          <label for="signupRole">Register As</label>
+          <select id="signupRole" required>
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <div class="form-options">
+          <label class="remember-me">
+            <input type="checkbox" required> I agree to the <a href="#">Terms of Service</a> & <a href="#">Privacy Policy</a>
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary auth-btn">Create Account</button>
+      </form>
+      <div class="auth-footer">
+        <p>Already have an account? <a href="login.html">Login</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>

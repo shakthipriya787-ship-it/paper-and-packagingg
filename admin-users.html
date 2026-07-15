@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Users | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page admin-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+
+<header id="mainHeader" class="dashboard-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Paper & Packaging Solutions" class="logo-img">
+      </a>
+      <button class="dash-hamburger" id="dashHamburger" aria-label="Open dashboard menu" aria-expanded="false">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="dash-hero admin-hero">
+  <div class="container">
+    <div class="dash-hero-content">
+      <div class="dash-user-info">
+        <div class="dash-avatar admin-avatar">AD</div>
+        <div>
+          <h1>User Management</h1>
+          <p>Manage all registered users and roles</p>
+        </div>
+      </div>
+      <div class="dash-hero-actions">
+<a href="404.html" class="btn btn-primary btn-sm">+ Add User</a>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar admin-avatar">AD</div>
+        <div>
+          <h4>Administrator</h4>
+          <p>admin@paperpacksolutions.com</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128202;</span> Dashboard
+        </a>
+        <a href="admin-users.html" class="sidebar-link active">
+          <span class="sidebar-icon">&#128101;</span> Users
+        </a>
+        <a href="admin-orders.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128230;</span> Orders
+        </a>
+        <a href="admin-products.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128196;</span> Products
+        </a>
+        <a href="admin-quotes.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128176;</span> Quotes
+        </a>
+        <a href="admin-reports.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128200;</span> Reports
+        </a>
+        <a href="admin-settings.html" class="sidebar-link">
+          <span class="sidebar-icon">&#9881;</span> Settings
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html" class="sidebar-link logout">
+          <span class="sidebar-icon">&#128682;</span> Logout
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon green">&#128101;</div>
+          <div class="dash-stat-info">
+            <h3>1,284</h3>
+            <p>Total Users</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon blue">&#128101;</div>
+          <div class="dash-stat-info">
+            <h3>1,142</h3>
+            <p>Active Users</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon orange">&#128274;</div>
+          <div class="dash-stat-info">
+            <h3>12</h3>
+            <p>Administrators</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon purple">&#128196;</div>
+          <div class="dash-stat-info">
+            <h3>130</h3>
+            <p>New This Month</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>All Users</h3>
+          <div class="dash-filters">
+            <select class="filter-select">
+              <option>All Roles</option>
+              <option>User</option>
+              <option>Admin</option>
+            </select>
+            <select class="filter-select">
+              <option>All Status</option>
+              <option>Active</option>
+              <option>Suspended</option>
+            </select>
+          </div>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Joined</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>John Doe</td>
+                <td>john.doe@example.com</td>
+                <td>User</td>
+                <td>Jan 15, 2025</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Sarah Williams</td>
+                <td>sarah@greenleaf.com</td>
+                <td>User</td>
+                <td>Mar 3, 2025</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>James Rodriguez</td>
+                <td>james@freshfoods.co</td>
+                <td>User</td>
+                <td>Jun 20, 2025</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Emily Chen</td>
+                <td>emily.chen@tech.co</td>
+                <td>User</td>
+                <td>Aug 8, 2025</td>
+                <td><span class="badge-status cancelled">Suspended</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Admin User</td>
+                <td>admin@paperpacksolutions.com</td>
+                <td>Admin</td>
+                <td>Jan 1, 2020</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Michael Park</td>
+                <td>michael.park@example.com</td>
+                <td>User</td>
+                <td>Sep 12, 2025</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Lisa Thompson</td>
+                <td>lisa.t@example.com</td>
+                <td>User</td>
+                <td>Nov 5, 2025</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    var userData = JSON.parse(localStorage.getItem('pps_user'));
+    if (userData) {
+      var fullName = userData.firstName + ' ' + userData.lastName;
+      document.querySelector('.sidebar-user h4').textContent = fullName.trim();
+      document.querySelector('.sidebar-user p').textContent = userData.email;
+      document.querySelector('.sidebar-avatar.admin-avatar').textContent = userData.initials;
+    }
+  })();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

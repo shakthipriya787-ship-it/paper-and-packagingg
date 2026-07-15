@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Shipment | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+
+<header id="mainHeader" class="dashboard-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Paper & Packaging Solutions" class="logo-img">
+      </a>
+      <button class="dash-hamburger" id="dashHamburger" aria-label="Open dashboard menu" aria-expanded="false">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="dash-hero">
+  <div class="container">
+    <div class="dash-hero-content">
+      <div class="dash-user-info">
+        <div class="dash-avatar">JD</div>
+        <div>
+          <h1>Track Shipment</h1>
+          <p>Real-time tracking for your orders</p>
+        </div>
+      </div>
+      <div class="dash-hero-actions">
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar">JD</div>
+        <div>
+          <h4>John Doe</h4>
+          <p>john.doe@example.com</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="user-dashboard.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128202;</span> Dashboard
+        </a>
+        <a href="user-orders.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128230;</span> My Orders
+        </a>
+        <a href="user-quotes.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128196;</span> My Quotes
+        </a>
+        <a href="user-wishlist.html" class="sidebar-link">
+          <span class="sidebar-icon">&#11088;</span> Wishlist
+        </a>
+        <a href="user-tracking.html" class="sidebar-link active">
+          <span class="sidebar-icon">&#128295;</span> Track Shipment
+        </a>
+        <a href="user-settings.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128100;</span> Account Settings
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html" class="sidebar-link logout">
+          <span class="sidebar-icon">&#128682;</span> Logout
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Track Your Order</h3>
+        </div>
+        <div class="dash-card-body">
+          <div class="track-search">
+            <input type="text" class="track-input" placeholder="Enter order number (e.g. #PP-2912)">
+            <button class="btn btn-primary" onclick="window.location.href='404.html'">Track</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Current Shipments</h3>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Order #</th>
+                <th>Product</th>
+                <th>Carrier</th>
+                <th>Status</th>
+                <th>Est. Delivery</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#PP-2912</td>
+                <td>Custom Mailers (200 pcs)</td>
+                <td>UPS</td>
+                <td><span class="badge-status shipped">In Transit</span></td>
+                <td>Jul 12, 2026</td>
+                <td><a href="404.html" class="dash-link">Details</a></td>
+              </tr>
+              <tr>
+                <td>#PP-2956</td>
+                <td>Kraft Paper Bags (1000 pcs)</td>
+                <td>FedEx</td>
+                <td><span class="badge-status processing">Processing</span></td>
+                <td>Jul 18, 2026</td>
+                <td><a href="404.html" class="dash-link">Details</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Tracking Timeline - #PP-2912</h3>
+        </div>
+        <div class="dash-card-body">
+          <div class="track-timeline">
+            <div class="track-step completed">
+              <div class="track-dot"></div>
+              <div class="track-info">
+                <h4>Order Placed</h4>
+                <p>Jun 28, 2026 - 10:30 AM</p>
+              </div>
+            </div>
+            <div class="track-step completed">
+              <div class="track-dot"></div>
+              <div class="track-info">
+                <h4>Processing at Warehouse</h4>
+                <p>Jun 29, 2026 - 2:15 PM</p>
+              </div>
+            </div>
+            <div class="track-step completed">
+              <div class="track-dot"></div>
+              <div class="track-info">
+                <h4>Picked Up by Carrier</h4>
+                <p>Jul 1, 2026 - 9:00 AM</p>
+              </div>
+            </div>
+            <div class="track-step active">
+              <div class="track-dot"></div>
+              <div class="track-info">
+                <h4>In Transit</h4>
+                <p>Last updated: Jul 10, 2026 - 4:45 PM &bull; Arrived at Memphis Hub</p>
+              </div>
+            </div>
+            <div class="track-step pending">
+              <div class="track-dot"></div>
+              <div class="track-info">
+                <h4>Out for Delivery</h4>
+                <p>Estimated: Jul 12, 2026</p>
+              </div>
+            </div>
+            <div class="track-step pending">
+              <div class="track-dot"></div>
+              <div class="track-info">
+                <h4>Delivered</h4>
+                <p>Estimated: Jul 12, 2026</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    var userData = JSON.parse(localStorage.getItem('pps_user'));
+    if (userData) {
+      var fullName = userData.firstName + ' ' + userData.lastName;
+      document.querySelector('.sidebar-user h4').textContent = fullName.trim();
+      document.querySelector('.sidebar-user p').textContent = userData.email;
+      document.querySelector('.sidebar-avatar').textContent = userData.initials;
+    }
+  })();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

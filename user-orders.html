@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+
+<header id="mainHeader" class="dashboard-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Paper & Packaging Solutions" class="logo-img">
+      </a>
+      <button class="dash-hamburger" id="dashHamburger" aria-label="Open dashboard menu" aria-expanded="false">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="dash-hero">
+  <div class="container">
+    <div class="dash-hero-content">
+      <div class="dash-user-info">
+        <div class="dash-avatar">JD</div>
+        <div>
+          <h1>My Orders</h1>
+          <p>Track and manage all your orders</p>
+        </div>
+      </div>
+      <div class="dash-hero-actions">
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar">JD</div>
+        <div>
+          <h4>John Doe</h4>
+          <p>john.doe@example.com</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="user-dashboard.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128202;</span> Dashboard
+        </a>
+        <a href="user-orders.html" class="sidebar-link active">
+          <span class="sidebar-icon">&#128230;</span> My Orders
+        </a>
+        <a href="user-quotes.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128196;</span> My Quotes
+        </a>
+        <a href="user-wishlist.html" class="sidebar-link">
+          <span class="sidebar-icon">&#11088;</span> Wishlist
+        </a>
+        <a href="user-tracking.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128295;</span> Track Shipment
+        </a>
+        <a href="user-settings.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128100;</span> Account Settings
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html" class="sidebar-link logout">
+          <span class="sidebar-icon">&#128682;</span> Logout
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>All Orders</h3>
+          <div class="dash-filters">
+            <select class="filter-select">
+              <option>All Status</option>
+              <option>Delivered</option>
+              <option>Shipped</option>
+              <option>Processing</option>
+              <option>Cancelled</option>
+            </select>
+          </div>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Order #</th>
+                <th>Product</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Total</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#PP-2847</td>
+                <td>Corrugated Boxes (500 pcs)</td>
+                <td>Jul 5, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$849.00</td>
+                <td><a href="404.html" class="dash-link">View</a></td>
+              </tr>
+              <tr>
+                <td>#PP-2912</td>
+                <td>Custom Mailers (200 pcs)</td>
+                <td>Jun 28, 2026</td>
+                <td><span class="badge-status shipped">Shipped</span></td>
+                <td>$420.00</td>
+                <td><a href="404.html" class="dash-link">Track</a></td>
+              </tr>
+              <tr>
+                <td>#PP-2956</td>
+                <td>Kraft Paper Bags (1000 pcs)</td>
+                <td>Jun 15, 2026</td>
+                <td><span class="badge-status processing">Processing</span></td>
+                <td>$1,250.00</td>
+                <td><a href="404.html" class="dash-link">View</a></td>
+              </tr>
+              <tr>
+                <td>#PP-2988</td>
+                <td>Gift Boxes (50 pcs)</td>
+                <td>Jun 2, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$375.00</td>
+                <td><a href="404.html" class="dash-link">View</a></td>
+              </tr>
+              <tr>
+                <td>#PP-3012</td>
+                <td>Eco-Friendly Mailers (300 pcs)</td>
+                <td>May 20, 2026</td>
+                <td><span class="badge-status cancelled">Cancelled</span></td>
+                <td>$0.00</td>
+                <td><a href="404.html" class="dash-link">Reorder</a></td>
+              </tr>
+              <tr>
+                <td>#PP-3035</td>
+                <td>Rigid Boxes (100 pcs)</td>
+                <td>Apr 28, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$1,890.00</td>
+                <td><a href="404.html" class="dash-link">View</a></td>
+              </tr>
+              <tr>
+                <td>#PP-3042</td>
+                <td>Bakery Boxes (250 pcs)</td>
+                <td>Apr 12, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$560.00</td>
+                <td><a href="404.html" class="dash-link">View</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    var userData = JSON.parse(localStorage.getItem('pps_user'));
+    if (userData) {
+      var fullName = userData.firstName + ' ' + userData.lastName;
+      document.querySelector('.sidebar-user h4').textContent = fullName.trim();
+      document.querySelector('.sidebar-user p').textContent = userData.email;
+      document.querySelector('.sidebar-avatar').textContent = userData.initials;
+    }
+  })();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

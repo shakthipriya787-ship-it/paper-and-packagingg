@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<section class="auth-section">
+  <div class="container">
+<div class="auth-card">
+      <div class="auth-back-row"><a href="index.html" class="auth-back-home"><i class="fas fa-arrow-left"></i> Back to Home</a></div>
+      <div class="auth-header">
+        
+        <h2>Welcome Back</h2>
+        <p>Sign in to your account to continue</p>
+      </div>
+      <form id="loginForm" class="auth-form">
+        <div class="form-group">
+          <label for="loginEmail">Email Address</label>
+          <input type="email" id="loginEmail" placeholder="you@gmail.com" required>
+          <span class="field-error" id="loginEmailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+            <button type="button" class="toggle-password" onclick="togglePassword('loginPassword', this)" aria-label="Show password"></button>
+          </div>
+          <span class="field-error" id="loginPasswordError"></span>
+        </div>
+        <div class="form-group">
+          <label for="loginRole">Sign In As</label>
+          <select id="loginRole" required>
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <div class="form-options">
+          <label class="remember-me">
+            <input type="checkbox"> Remember me
+          </label>
+          <a href="404.html" class="forgot-link">Forgot Password?</a>
+        </div>
+        <button type="submit" class="btn btn-primary auth-btn">Login</button>
+      </form>
+      <div class="auth-footer">
+        <p>Don't have an account? <a href="signup.html">Signup</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>

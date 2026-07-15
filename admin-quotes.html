@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Quotes | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page admin-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+
+<header id="mainHeader" class="dashboard-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Paper & Packaging Solutions" class="logo-img">
+      </a>
+      <button class="dash-hamburger" id="dashHamburger" aria-label="Open dashboard menu" aria-expanded="false">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="dash-hero admin-hero">
+  <div class="container">
+    <div class="dash-hero-content">
+      <div class="dash-user-info">
+        <div class="dash-avatar admin-avatar">AD</div>
+        <div>
+          <h1>Manage Quotes</h1>
+          <p>Review and respond to pricing requests</p>
+        </div>
+      </div>
+      <div class="dash-hero-actions">
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar admin-avatar">AD</div>
+        <div>
+          <h4>Administrator</h4>
+          <p>admin@paperpacksolutions.com</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128202;</span> Dashboard
+        </a>
+        <a href="admin-users.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128101;</span> Users
+        </a>
+        <a href="admin-orders.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128230;</span> Orders
+        </a>
+        <a href="admin-products.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128196;</span> Products
+        </a>
+        <a href="admin-quotes.html" class="sidebar-link active">
+          <span class="sidebar-icon">&#128176;</span> Quotes
+        </a>
+        <a href="admin-reports.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128200;</span> Reports
+        </a>
+        <a href="admin-settings.html" class="sidebar-link">
+          <span class="sidebar-icon">&#9881;</span> Settings
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html" class="sidebar-link logout">
+          <span class="sidebar-icon">&#128682;</span> Logout
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon orange">&#128196;</div>
+          <div class="dash-stat-info">
+            <h3>24</h3>
+            <p>Pending Quotes</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon green">&#10004;</div>
+          <div class="dash-stat-info">
+            <h3>142</h3>
+            <p>Approved</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon blue">&#128337;</div>
+          <div class="dash-stat-info">
+            <h3>18</h3>
+            <p>Expired</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon purple">&#128221;</div>
+          <div class="dash-stat-info">
+            <h3>184</h3>
+            <p>Total Quotes</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Quote Requests</h3>
+          <div class="dash-filters">
+            <select class="filter-select">
+              <option>All Status</option>
+              <option>Pending</option>
+              <option>Approved</option>
+              <option>Countered</option>
+              <option>Expired</option>
+            </select>
+          </div>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Quote #</th>
+                <th>Customer</th>
+                <th>Product</th>
+                <th>Requested</th>
+                <th>Status</th>
+                <th>Amount</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#QT-1042</td>
+                <td>John Doe</td>
+                <td>Custom Corrugated Boxes</td>
+                <td>Jul 8, 2026</td>
+                <td><span class="badge-status processing">Pending</span></td>
+                <td>&mdash;</td>
+                <td><a href="#" class="dash-link">Respond</a></td>
+              </tr>
+              <tr>
+                <td>#QT-1041</td>
+                <td>Sarah Williams</td>
+                <td>Gift Boxes Premium</td>
+                <td>Jul 7, 2026</td>
+                <td><span class="badge-status processing">Pending</span></td>
+                <td>&mdash;</td>
+                <td><a href="#" class="dash-link">Respond</a></td>
+              </tr>
+              <tr>
+                <td>#QT-1039</td>
+                <td>James Rodriguez</td>
+                <td>Kraft Paper Bags</td>
+                <td>Jul 1, 2026</td>
+                <td><span class="badge-status delivered">Approved</span></td>
+                <td>$2,450.00</td>
+                <td><a href="#" class="dash-link">View</a></td>
+              </tr>
+              <tr>
+                <td>#QT-1035</td>
+                <td>Emily Chen</td>
+                <td>Gift Boxes Set</td>
+                <td>Jun 25, 2026</td>
+                <td><span class="badge-status shipped">Countered</span></td>
+                <td>$890.00</td>
+                <td><a href="#" class="dash-link">Review</a></td>
+              </tr>
+              <tr>
+                <td>#QT-1028</td>
+                <td>Michael Park</td>
+                <td>Eco Mailers Bulk</td>
+                <td>Jun 10, 2026</td>
+                <td><span class="badge-status cancelled">Expired</span></td>
+                <td>&mdash;</td>
+                <td><a href="#" class="dash-link">Delete</a></td>
+              </tr>
+              <tr>
+                <td>#QT-1021</td>
+                <td>Lisa Thompson</td>
+                <td>Branded Mailers</td>
+                <td>May 28, 2026</td>
+                <td><span class="badge-status delivered">Approved</span></td>
+                <td>$1,120.00</td>
+                <td><a href="#" class="dash-link">View</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    var userData = JSON.parse(localStorage.getItem('pps_user'));
+    if (userData) {
+      var fullName = userData.firstName + ' ' + userData.lastName;
+      document.querySelector('.sidebar-user h4').textContent = fullName.trim();
+      document.querySelector('.sidebar-user p').textContent = userData.email;
+      document.querySelector('.sidebar-avatar.admin-avatar').textContent = userData.initials;
+    }
+  })();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

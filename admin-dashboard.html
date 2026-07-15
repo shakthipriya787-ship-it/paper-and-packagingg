@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page admin-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+<header id="mainHeader" class="dashboard-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Paper & Packaging Solutions" class="logo-img">
+      </a>
+      <button class="dash-hamburger" id="dashHamburger" aria-label="Open dashboard menu" aria-expanded="false">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="dash-hero admin-hero">
+  <div class="container">
+    <div class="dash-hero-content">
+      <div class="dash-user-info">
+        <div class="dash-avatar admin-avatar">AD</div>
+        <div>
+          <h1>Admin Dashboard</h1>
+          <p>Welcome back, Admin &bull; Manage your store</p>
+        </div>
+      </div>
+      <div class="dash-hero-actions">
+<a href="404.html" class="btn btn-primary btn-sm">+ Add Product</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar admin-avatar">AD</div>
+        <div>
+          <h4>Administrator</h4>
+          <p>admin@paperpacksolutions.com</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="sidebar-link active">
+          <span class="sidebar-icon"><i class="fas fa-gauge-high"></i></span><span class="sidebar-label">Dashboard</span>
+        </a>
+        <a href="admin-users.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-users"></i></span><span class="sidebar-label">Users</span>
+        </a>
+        <a href="admin-orders.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-box-open"></i></span><span class="sidebar-label">Orders</span>
+        </a>
+        <a href="admin-products.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-boxes-stacked"></i></span><span class="sidebar-label">Products</span>
+        </a>
+        <a href="admin-quotes.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-file-invoice-dollar"></i></span><span class="sidebar-label">Quotes</span>
+        </a>
+        <a href="admin-reports.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-chart-line"></i></span><span class="sidebar-label">Reports</span>
+        </a>
+        <a href="admin-settings.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-gear"></i></span><span class="sidebar-label">Settings</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html" class="sidebar-link logout">
+          <span class="sidebar-icon"><i class="fas fa-right-from-bracket"></i></span><span class="sidebar-label">Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon green"><i class="fas fa-users"></i></div>
+          <div class="dash-stat-info">
+            <h3>1,284</h3>
+            <p>Total Users</p>
+            <span class="stat-change up">+12 this week</span>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon orange"><i class="fas fa-box-open"></i></div>
+          <div class="dash-stat-info">
+            <h3>486</h3>
+            <p>Total Orders</p>
+            <span class="stat-change up">+8 this week</span>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon blue"><i class="fas fa-dollar-sign"></i></div>
+          <div class="dash-stat-info">
+            <h3>$128.4K</h3>
+            <p>Total Revenue</p>
+            <span class="stat-change up">+5.2%</span>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon purple"><i class="fas fa-boxes-stacked"></i></div>
+          <div class="dash-stat-info">
+            <h3>64</h3>
+            <p>Products</p>
+            <span class="stat-change">Unchanged</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Recent Orders</h3>
+          <a href="404.html" class="dash-link">Manage Orders &#8594;</a>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Order #</th>
+                <th>Customer</th>
+                <th>Product</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Total</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#PP-3025</td>
+                <td>Sarah Williams</td>
+                <td>Custom Mailer Boxes</td>
+                <td>Jul 9, 2026</td>
+                <td><span class="badge-status processing">Processing</span></td>
+                <td>$620.00</td>
+              </tr>
+              <tr>
+                <td>#PP-3024</td>
+                <td>James Rodriguez</td>
+                <td>Kraft Paper Bags</td>
+                <td>Jul 8, 2026</td>
+                <td><span class="badge-status shipped">Shipped</span></td>
+                <td>$1,450.00</td>
+              </tr>
+              <tr>
+                <td>#PP-3023</td>
+                <td>Emily Chen</td>
+                <td>Corrugated Boxes</td>
+                <td>Jul 7, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$2,100.00</td>
+              </tr>
+              <tr>
+                <td>#PP-3022</td>
+                <td>Michael Park</td>
+                <td>Gift Boxes</td>
+                <td>Jul 6, 2026</td>
+                <td><span class="badge-status pending">Pending</span></td>
+                <td>$375.00</td>
+              </tr>
+              <tr>
+                <td>#PP-3021</td>
+                <td>Lisa Thompson</td>
+                <td>Eco Mailers</td>
+                <td>Jul 5, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$280.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="dash-grid-2">
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Sales Overview</h3>
+            <span class="dash-link">This Month</span>
+          </div>
+          <div class="dash-card-body">
+            <div class="chart-bars">
+              <div class="chart-bar-item">
+                <span>Mon</span>
+                <div class="chart-bar"><div class="chart-bar-fill" style="height:60%"></div></div>
+              </div>
+              <div class="chart-bar-item">
+                <span>Tue</span>
+                <div class="chart-bar"><div class="chart-bar-fill" style="height:45%"></div></div>
+              </div>
+              <div class="chart-bar-item">
+                <span>Wed</span>
+                <div class="chart-bar"><div class="chart-bar-fill" style="height:75%"></div></div>
+              </div>
+              <div class="chart-bar-item">
+                <span>Thu</span>
+                <div class="chart-bar"><div class="chart-bar-fill" style="height:55%"></div></div>
+              </div>
+              <div class="chart-bar-item">
+                <span>Fri</span>
+                <div class="chart-bar"><div class="chart-bar-fill" style="height:80%"></div></div>
+              </div>
+              <div class="chart-bar-item">
+                <span>Sat</span>
+                <div class="chart-bar"><div class="chart-bar-fill" style="height:35%"></div></div>
+              </div>
+              <div class="chart-bar-item">
+                <span>Sun</span>
+                <div class="chart-bar"><div class="chart-bar-fill" style="height:40%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Revenue Metrics</h3>
+          </div>
+          <div class="dash-card-body">
+            <div class="metric-list">
+              <div class="metric-item">
+                <span class="metric-label">Monthly Revenue</span>
+                <span class="metric-value">$28,450</span>
+                <span class="metric-change up">+8.3%</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-label">Avg. Order Value</span>
+                <span class="metric-value">$264</span>
+                <span class="metric-change up">+2.1%</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-label">Conversion Rate</span>
+                <span class="metric-value">3.8%</span>
+                <span class="metric-change up">+0.4%</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-label">Pending Orders</span>
+                <span class="metric-value">18</span>
+                <span class="metric-change down">-5</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-label">Refund Rate</span>
+                <span class="metric-value">1.2%</span>
+                <span class="metric-change down">+0.1%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Recent Users</h3>
+          <a href="404.html" class="dash-link">View All &#8594;</a>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Company</th>
+                <th>Joined</th>
+                <th>Orders</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sarah Williams</td>
+                <td>sarah@example.com</td>
+                <td>Williams Co.</td>
+                <td>Jul 8, 2026</td>
+                <td>3</td>
+                <td><span class="badge-status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td>James Rodriguez</td>
+                <td>james@example.com</td>
+                <td>Rodriguez Inc.</td>
+                <td>Jul 6, 2026</td>
+                <td>7</td>
+                <td><span class="badge-status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td>Emily Chen</td>
+                <td>emily@example.com</td>
+                <td>Chen Packaging</td>
+                <td>Jul 3, 2026</td>
+                <td>1</td>
+                <td><span class="badge-status pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td>Michael Park</td>
+                <td>michael@example.com</td>
+                <td>Park Corp</td>
+                <td>Jun 28, 2026</td>
+                <td>12</td>
+                <td><span class="badge-status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td>Lisa Thompson</td>
+                <td>lisa@example.com</td>
+                <td>Thompson Ltd.</td>
+                <td>Jun 25, 2026</td>
+                <td>0</td>
+                <td><span class="badge-status cancelled">Inactive</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="dash-grid-3">
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Order Status</h3>
+          </div>
+          <div class="dash-card-body">
+            <div class="status-breakdown">
+              <div class="status-row">
+                <span class="status-label">Delivered</span>
+                <div class="status-bar"><div class="status-bar-fill" style="width:55%"></div></div>
+                <span class="status-count">267</span>
+              </div>
+              <div class="status-row">
+                <span class="status-label">Shipped</span>
+                <div class="status-bar"><div class="status-bar-fill shipped-fill" style="width:20%"></div></div>
+                <span class="status-count">98</span>
+              </div>
+              <div class="status-row">
+                <span class="status-label">Processing</span>
+                <div class="status-bar"><div class="status-bar-fill processing-fill" style="width:15%"></div></div>
+                <span class="status-count">73</span>
+              </div>
+              <div class="status-row">
+                <span class="status-label">Pending</span>
+                <div class="status-bar"><div class="status-bar-fill pending-fill" style="width:7%"></div></div>
+                <span class="status-count">34</span>
+              </div>
+              <div class="status-row">
+                <span class="status-label">Cancelled</span>
+                <div class="status-bar"><div class="status-bar-fill cancelled-fill" style="width:3%"></div></div>
+                <span class="status-count">14</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>User Management</h3>
+          </div>
+          <div class="dash-card-body">
+            <div class="dash-actions">
+              <a href="404.html" class="dash-action"><i class="fas fa-users"></i> View All Users</a>
+              <a href="404.html" class="dash-action"><i class="fas fa-user-shield"></i> Manage Roles</a>
+              <a href="404.html" class="dash-action"><i class="fas fa-download"></i> Export Data</a>
+            </div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>System</h3>
+          </div>
+          <div class="dash-card-body">
+            <div class="dash-actions">
+              <a href="404.html" class="dash-action"><i class="fas fa-gear"></i> Site Settings</a>
+              <a href="404.html" class="dash-action"><i class="fas fa-chart-bar"></i> Reports</a>
+              <a href="404.html" class="dash-action"><i class="fas fa-clipboard-list"></i> Audit Log</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<script>
+  (function() {
+    var userData = JSON.parse(localStorage.getItem('pps_user'));
+    if (userData) {
+      var fullName = userData.firstName + ' ' + userData.lastName;
+      document.querySelector('.dash-user-info p').innerHTML = 'Welcome back, ' + fullName.trim() + ' &bull; Manage your store';
+      document.querySelector('.dash-avatar.admin-avatar').textContent = userData.initials;
+      document.querySelector('.sidebar-user h4').textContent = fullName.trim();
+      document.querySelector('.sidebar-user p').textContent = userData.email;
+      document.querySelector('.sidebar-avatar.admin-avatar').textContent = userData.initials;
+    }
+  })();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

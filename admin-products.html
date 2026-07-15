@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Products | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page admin-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+
+<header id="mainHeader" class="dashboard-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Paper & Packaging Solutions" class="logo-img">
+      </a>
+      <button class="dash-hamburger" id="dashHamburger" aria-label="Open dashboard menu" aria-expanded="false">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="dash-hero admin-hero">
+  <div class="container">
+    <div class="dash-hero-content">
+      <div class="dash-user-info">
+        <div class="dash-avatar admin-avatar">AD</div>
+        <div>
+          <h1>Manage Products</h1>
+          <p>Add, edit, and manage your product catalog</p>
+        </div>
+      </div>
+      <div class="dash-hero-actions">
+<a href="404.html" class="btn btn-primary btn-sm">+ Add Product</a>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar admin-avatar">AD</div>
+        <div>
+          <h4>Administrator</h4>
+          <p>admin@paperpacksolutions.com</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128202;</span> Dashboard
+        </a>
+        <a href="admin-users.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128101;</span> Users
+        </a>
+        <a href="admin-orders.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128230;</span> Orders
+        </a>
+        <a href="admin-products.html" class="sidebar-link active">
+          <span class="sidebar-icon">&#128196;</span> Products
+        </a>
+        <a href="admin-quotes.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128176;</span> Quotes
+        </a>
+        <a href="admin-reports.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128200;</span> Reports
+        </a>
+        <a href="admin-settings.html" class="sidebar-link">
+          <span class="sidebar-icon">&#9881;</span> Settings
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html" class="sidebar-link logout">
+          <span class="sidebar-icon">&#128682;</span> Logout
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon purple">&#128230;</div>
+          <div class="dash-stat-info">
+            <h3>64</h3>
+            <p>Total Products</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon green">&#128230;</div>
+          <div class="dash-stat-info">
+            <h3>58</h3>
+            <p>Active</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon orange">&#128196;</div>
+          <div class="dash-stat-info">
+            <h3>6</h3>
+            <p>Out of Stock</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon blue">&#128200;</div>
+          <div class="dash-stat-info">
+            <h3>12</h3>
+            <p>Categories</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Product Catalog</h3>
+          <div class="dash-filters">
+            <select class="filter-select">
+              <option>All Categories</option>
+              <option>Boxes</option>
+              <option>Bags</option>
+              <option>Mailers</option>
+              <option>Gift</option>
+              <option>Eco</option>
+            </select>
+          </div>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Sales</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Corrugated Boxes</td>
+                <td>Boxes</td>
+                <td>$0.89/pc</td>
+                <td>5,240</td>
+                <td>2,340</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Custom Mailers</td>
+                <td>Mailers</td>
+                <td>$1.25/pc</td>
+                <td>3,100</td>
+                <td>1,890</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Kraft Paper Bags</td>
+                <td>Bags</td>
+                <td>$0.45/pc</td>
+                <td>8,500</td>
+                <td>4,200</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Gift Boxes Premium</td>
+                <td>Gift</td>
+                <td>$3.50/pc</td>
+                <td>0</td>
+                <td>890</td>
+                <td><span class="badge-status cancelled">Out of Stock</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Eco-Friendly Mailers</td>
+                <td>Eco</td>
+                <td>$0.95/pc</td>
+                <td>1,200</td>
+                <td>3,450</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Bakery Boxes</td>
+                <td>Boxes</td>
+                <td>$1.10/pc</td>
+                <td>2,800</td>
+                <td>1,560</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+              <tr>
+                <td>Rigid Boxes</td>
+                <td>Gift</td>
+                <td>$4.25/pc</td>
+                <td>650</td>
+                <td>420</td>
+                <td><span class="badge-status delivered">Active</span></td>
+                <td><a href="#" class="dash-link">Edit</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    var userData = JSON.parse(localStorage.getItem('pps_user'));
+    if (userData) {
+      var fullName = userData.firstName + ' ' + userData.lastName;
+      document.querySelector('.sidebar-user h4').textContent = fullName.trim();
+      document.querySelector('.sidebar-user p').textContent = userData.email;
+      document.querySelector('.sidebar-avatar.admin-avatar').textContent = userData.initials;
+    }
+  })();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

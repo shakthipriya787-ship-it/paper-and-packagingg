@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Orders | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page admin-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+
+<header id="mainHeader" class="dashboard-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Paper & Packaging Solutions" class="logo-img">
+      </a>
+      <button class="dash-hamburger" id="dashHamburger" aria-label="Open dashboard menu" aria-expanded="false">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="dash-hero admin-hero">
+  <div class="container">
+    <div class="dash-hero-content">
+      <div class="dash-user-info">
+        <div class="dash-avatar admin-avatar">AD</div>
+        <div>
+          <h1>Manage Orders</h1>
+          <p>View, update, and process customer orders</p>
+        </div>
+      </div>
+      <div class="dash-hero-actions">
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar admin-avatar">AD</div>
+        <div>
+          <h4>Administrator</h4>
+          <p>admin@paperpacksolutions.com</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="admin-dashboard.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128202;</span> Dashboard
+        </a>
+        <a href="admin-users.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128101;</span> Users
+        </a>
+        <a href="admin-orders.html" class="sidebar-link active">
+          <span class="sidebar-icon">&#128230;</span> Orders
+        </a>
+        <a href="admin-products.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128196;</span> Products
+        </a>
+        <a href="admin-quotes.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128176;</span> Quotes
+        </a>
+        <a href="admin-reports.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128200;</span> Reports
+        </a>
+        <a href="admin-settings.html" class="sidebar-link">
+          <span class="sidebar-icon">&#9881;</span> Settings
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html" class="sidebar-link logout">
+          <span class="sidebar-icon">&#128682;</span> Logout
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon orange">&#128230;</div>
+          <div class="dash-stat-info">
+            <h3>486</h3>
+            <p>Total Orders</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon green">&#128230;</div>
+          <div class="dash-stat-info">
+            <h3>412</h3>
+            <p>Completed</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon blue">&#128666;</div>
+          <div class="dash-stat-info">
+            <h3>38</h3>
+            <p>In Transit</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon purple">&#128337;</div>
+          <div class="dash-stat-info">
+            <h3>36</h3>
+            <p>Pending</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>All Orders</h3>
+          <div class="dash-filters">
+            <select class="filter-select">
+              <option>All Status</option>
+              <option>Pending</option>
+              <option>Processing</option>
+              <option>Shipped</option>
+              <option>Delivered</option>
+              <option>Cancelled</option>
+            </select>
+          </div>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Order #</th>
+                <th>Customer</th>
+                <th>Product</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Total</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#PP-3025</td>
+                <td>Sarah Williams</td>
+                <td>Custom Mailer Boxes</td>
+                <td>Jul 9, 2026</td>
+                <td><span class="badge-status processing">Processing</span></td>
+                <td>$620.00</td>
+                <td><a href="#" class="dash-link">Update</a></td>
+              </tr>
+              <tr>
+                <td>#PP-3024</td>
+                <td>James Rodriguez</td>
+                <td>Kraft Paper Bags</td>
+                <td>Jul 8, 2026</td>
+                <td><span class="badge-status shipped">Shipped</span></td>
+                <td>$1,450.00</td>
+                <td><a href="#" class="dash-link">Update</a></td>
+              </tr>
+              <tr>
+                <td>#PP-3023</td>
+                <td>Emily Chen</td>
+                <td>Corrugated Boxes</td>
+                <td>Jul 7, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$2,100.00</td>
+                <td><a href="#" class="dash-link">View</a></td>
+              </tr>
+              <tr>
+                <td>#PP-3022</td>
+                <td>Michael Park</td>
+                <td>Gift Boxes</td>
+                <td>Jul 6, 2026</td>
+                <td><span class="badge-status pending">Pending</span></td>
+                <td>$375.00</td>
+                <td><a href="#" class="dash-link">Process</a></td>
+              </tr>
+              <tr>
+                <td>#PP-3021</td>
+                <td>Lisa Thompson</td>
+                <td>Eco Mailers</td>
+                <td>Jul 5, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$280.00</td>
+                <td><a href="#" class="dash-link">View</a></td>
+              </tr>
+              <tr>
+                <td>#PP-3020</td>
+                <td>John Doe</td>
+                <td>Corrugated Boxes</td>
+                <td>Jul 3, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$849.00</td>
+                <td><a href="#" class="dash-link">View</a></td>
+              </tr>
+              <tr>
+                <td>#PP-3019</td>
+                <td>Sarah Williams</td>
+                <td>Branded Mailers</td>
+                <td>Jun 30, 2026</td>
+                <td><span class="badge-status cancelled">Cancelled</span></td>
+                <td>$0.00</td>
+                <td><a href="#" class="dash-link">View</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    var userData = JSON.parse(localStorage.getItem('pps_user'));
+    if (userData) {
+      var fullName = userData.firstName + ' ' + userData.lastName;
+      document.querySelector('.sidebar-user h4').textContent = fullName.trim();
+      document.querySelector('.sidebar-user p').textContent = userData.email;
+      document.querySelector('.sidebar-avatar.admin-avatar').textContent = userData.initials;
+    }
+  })();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

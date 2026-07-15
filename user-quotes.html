@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Quotes | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+
+<header id="mainHeader" class="dashboard-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Paper & Packaging Solutions" class="logo-img">
+      </a>
+      <button class="dash-hamburger" id="dashHamburger" aria-label="Open dashboard menu" aria-expanded="false">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="dash-hero">
+  <div class="container">
+    <div class="dash-hero-content">
+      <div class="dash-user-info">
+        <div class="dash-avatar">JD</div>
+        <div>
+          <h1>My Quotes</h1>
+          <p>View and manage your pricing requests</p>
+        </div>
+      </div>
+      <div class="dash-hero-actions">
+<a href="404.html" class="btn btn-primary btn-sm">+ Request New Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar">JD</div>
+        <div>
+          <h4>John Doe</h4>
+          <p>john.doe@example.com</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="user-dashboard.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128202;</span> Dashboard
+        </a>
+        <a href="user-orders.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128230;</span> My Orders
+        </a>
+        <a href="user-quotes.html" class="sidebar-link active">
+          <span class="sidebar-icon">&#128196;</span> My Quotes
+        </a>
+        <a href="user-wishlist.html" class="sidebar-link">
+          <span class="sidebar-icon">&#11088;</span> Wishlist
+        </a>
+        <a href="user-tracking.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128295;</span> Track Shipment
+        </a>
+        <a href="user-settings.html" class="sidebar-link">
+          <span class="sidebar-icon">&#128100;</span> Account Settings
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html" class="sidebar-link logout">
+          <span class="sidebar-icon">&#128682;</span> Logout
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon orange">&#128196;</div>
+          <div class="dash-stat-info">
+            <h3>3</h3>
+            <p>Active Quotes</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon green">&#10004;</div>
+          <div class="dash-stat-info">
+            <h3>8</h3>
+            <p>Approved</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon blue">&#128337;</div>
+          <div class="dash-stat-info">
+            <h3>2</h3>
+            <p>Expired</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon purple">&#128221;</div>
+          <div class="dash-stat-info">
+            <h3>13</h3>
+            <p>Total</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Quote Requests</h3>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Quote #</th>
+                <th>Product</th>
+                <th>Requested</th>
+                <th>Status</th>
+                <th>Amount</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#QT-1042</td>
+                <td>Custom Corrugated Boxes</td>
+                <td>Jul 8, 2026</td>
+                <td><span class="badge-status processing">Pending</span></td>
+                <td>&mdash;</td>
+                <td><a href="404.html" class="dash-link">View</a></td>
+              </tr>
+              <tr>
+                <td>#QT-1039</td>
+                <td>Kraft Paper Bags (2000 pcs)</td>
+                <td>Jul 1, 2026</td>
+                <td><span class="badge-status delivered">Approved</span></td>
+                <td>$2,450.00</td>
+                <td><a href="404.html" class="dash-link">Accept</a></td>
+              </tr>
+              <tr>
+                <td>#QT-1035</td>
+                <td>Gift Boxes Premium Set</td>
+                <td>Jun 25, 2026</td>
+                <td><span class="badge-status shipped">Countered</span></td>
+                <td>$890.00</td>
+                <td><a href="404.html" class="dash-link">Review</a></td>
+              </tr>
+              <tr>
+                <td>#QT-1028</td>
+                <td>Eco Mailers Bulk Order</td>
+                <td>Jun 10, 2026</td>
+                <td><span class="badge-status cancelled">Expired</span></td>
+                <td>&mdash;</td>
+                <td><a href="404.html" class="dash-link">Renew</a></td>
+              </tr>
+              <tr>
+                <td>#QT-1021</td>
+                <td>Branded Mailer Boxes</td>
+                <td>May 28, 2026</td>
+                <td><span class="badge-status delivered">Approved</span></td>
+                <td>$1,120.00</td>
+                <td><a href="404.html" class="dash-link">Order</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    var userData = JSON.parse(localStorage.getItem('pps_user'));
+    if (userData) {
+      var fullName = userData.firstName + ' ' + userData.lastName;
+      document.querySelector('.sidebar-user h4').textContent = fullName.trim();
+      document.querySelector('.sidebar-user p').textContent = userData.email;
+      document.querySelector('.sidebar-avatar').textContent = userData.initials;
+    }
+  })();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

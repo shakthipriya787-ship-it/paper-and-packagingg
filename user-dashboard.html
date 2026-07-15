@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Dashboard | Paper & Packaging Solutions</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+
+<div class="preloader" id="preloader">
+  <div class="spinner"></div>
+</div>
+
+<button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+<header id="mainHeader" class="dashboard-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/stackly logo.webp" alt="Paper & Packaging Solutions" class="logo-img">
+      </a>
+      <button class="dash-hamburger" id="dashHamburger" aria-label="Open dashboard menu" aria-expanded="false">&#9776;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="dash-hero">
+  <div class="container">
+    <div class="dash-hero-content">
+      <div class="dash-user-info">
+        <div class="dash-avatar">JD</div>
+        <div>
+          <h1>Welcome back, John Doe</h1>
+          <p>john.doe@example.com &bull; Member since 2025</p>
+        </div>
+      </div>
+      <div class="dash-hero-actions">
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="dash-section">
+  <div class="dash-layout">
+    <aside class="dash-sidebar">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar">JD</div>
+        <div>
+          <h4>John Doe</h4>
+          <p>john.doe@example.com</p>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="user-dashboard.html" class="sidebar-link active">
+          <span class="sidebar-icon"><i class="fas fa-gauge-high"></i></span><span class="sidebar-label">Dashboard</span>
+        </a>
+        <a href="user-orders.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-box-open"></i></span><span class="sidebar-label">My Orders</span>
+        </a>
+        <a href="user-quotes.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-file-invoice"></i></span><span class="sidebar-label">My Quotes</span>
+        </a>
+        <a href="user-wishlist.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-star"></i></span><span class="sidebar-label">Wishlist</span>
+        </a>
+        <a href="user-tracking.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-truck"></i></span><span class="sidebar-label">Track Shipment</span>
+        </a>
+        <a href="user-settings.html" class="sidebar-link">
+          <span class="sidebar-icon"><i class="fas fa-user-gear"></i></span><span class="sidebar-label">Account Settings</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="login.html" class="sidebar-link logout">
+          <span class="sidebar-icon"><i class="fas fa-right-from-bracket"></i></span><span class="sidebar-label">Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-stats">
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon green"><i class="fas fa-box-open"></i></div>
+          <div class="dash-stat-info">
+            <h3>12</h3>
+            <p>Total Orders</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon orange"><i class="fas fa-file-invoice"></i></div>
+          <div class="dash-stat-info">
+            <h3>3</h3>
+            <p>Active Quotes</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon blue"><i class="fas fa-truck"></i></div>
+          <div class="dash-stat-info">
+            <h3>2</h3>
+            <p>In Transit</p>
+          </div>
+        </div>
+        <div class="dash-stat-card">
+          <div class="dash-stat-icon purple"><i class="fas fa-star"></i></div>
+          <div class="dash-stat-info">
+            <h3>5</h3>
+            <p>Wishlist Items</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Recent Orders</h3>
+          <a href="404.html" class="dash-link">View All &#8594;</a>
+        </div>
+        <div class="dash-table-wrap">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Order #</th>
+                <th>Product</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Total</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>#PP-2847</td>
+                <td>Corrugated Boxes (500 pcs)</td>
+                <td>Jul 5, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$849.00</td>
+              </tr>
+              <tr>
+                <td>#PP-2912</td>
+                <td>Custom Mailers (200 pcs)</td>
+                <td>Jun 28, 2026</td>
+                <td><span class="badge-status shipped">Shipped</span></td>
+                <td>$420.00</td>
+              </tr>
+              <tr>
+                <td>#PP-2956</td>
+                <td>Kraft Paper Bags (1000 pcs)</td>
+                <td>Jun 15, 2026</td>
+                <td><span class="badge-status processing">Processing</span></td>
+                <td>$1,250.00</td>
+              </tr>
+              <tr>
+                <td>#PP-2988</td>
+                <td>Gift Boxes (50 pcs)</td>
+                <td>Jun 2, 2026</td>
+                <td><span class="badge-status delivered">Delivered</span></td>
+                <td>$375.00</td>
+              </tr>
+              <tr>
+                <td>#PP-3012</td>
+                <td>Eco-Friendly Mailers (300 pcs)</td>
+                <td>May 20, 2026</td>
+                <td><span class="badge-status cancelled">Cancelled</span></td>
+                <td>$0.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="dash-grid-2">
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Account Details</h3>
+            <a href="404.html" class="dash-link">Edit &#9998;</a>
+          </div>
+          <div class="dash-card-body">
+            <div class="detail-row"><span class="detail-label">Name</span><span>John Doe</span></div>
+            <div class="detail-row"><span class="detail-label">Email</span><span>john.doe@example.com</span></div>
+            <div class="detail-row"><span class="detail-label">Phone</span><span>+1 (555) 123-4567</span></div>
+            <div class="detail-row"><span class="detail-label">Company</span><span>TechGear Online</span></div>
+            <div class="detail-row"><span class="detail-label">Address</span><span>123 Business Ave, Suite 200, CA 90210</span></div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Quick Actions</h3>
+          </div>
+          <div class="dash-card-body">
+            <div class="dash-actions">
+              <a href="404.html" class="dash-action"><i class="fas fa-box"></i> Order Products</a>
+              <a href="404.html" class="dash-action"><i class="fas fa-comment-dots"></i> Request a Quote</a>
+              <a href="404.html" class="dash-action"><i class="fas fa-file-invoice"></i> Download Invoice</a>
+              <a href="404.html" class="dash-action"><i class="fas fa-truck"></i> Track Shipment</a>
+              <a href="404.html" class="dash-action"><i class="fas fa-bell"></i> Update Profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Spending Overview</h3>
+          <span class="dash-link">Last 6 Months</span>
+        </div>
+        <div class="dash-card-body">
+          <div class="dash-chart">
+            <div class="chart-bar-group">
+              <div class="chart-bar" style="height:45%"><span class="chart-label">Feb</span><span class="chart-value">$620</span></div>
+              <div class="chart-bar" style="height:70%"><span class="chart-label">Mar</span><span class="chart-value">$1,120</span></div>
+              <div class="chart-bar" style="height:55%"><span class="chart-label">Apr</span><span class="chart-value">$890</span></div>
+              <div class="chart-bar" style="height:85%"><span class="chart-label">May</span><span class="chart-value">$1,450</span></div>
+              <div class="chart-bar" style="height:60%"><span class="chart-label">Jun</span><span class="chart-value">$980</span></div>
+              <div class="chart-bar active" style="height:95%"><span class="chart-label">Jul</span><span class="chart-value">$1,670</span></div>
+            </div>
+          </div>
+          <div class="dash-stats-inline">
+            <div class="stat-inline-item">
+              <span class="stat-inline-label">Total Spent (6mo)</span>
+              <span class="stat-inline-value">$6,730</span>
+            </div>
+            <div class="stat-inline-item">
+              <span class="stat-inline-label">Avg. Order Value</span>
+              <span class="stat-inline-value">$560</span>
+            </div>
+            <div class="stat-inline-item">
+              <span class="stat-inline-label">This Month</span>
+              <span class="stat-inline-value highlight">$1,670</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-grid-2">
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Payment & Billing</h3>
+            <a href="404.html" class="dash-link">Manage &#9998;</a>
+          </div>
+          <div class="dash-card-body">
+            <div class="billing-summary">
+              <div class="billing-row">
+                <span class="detail-label">Outstanding Balance</span>
+                <span class="billing-amount warning">$420.00</span>
+              </div>
+              <div class="billing-row">
+                <span class="detail-label">Last Payment</span>
+                <span>$849.00 on Jul 6, 2026</span>
+              </div>
+              <div class="billing-row">
+                <span class="detail-label">Payment Method</span>
+                <span><i class="fas fa-credit-card"></i> Visa ending in 4242</span>
+              </div>
+              <div class="billing-row">
+                <span class="detail-label">Billing Cycle</span>
+                <span>Net 30</span>
+              </div>
+            </div>
+            <div class="dash-actions" style="margin-top:1rem;">
+              <a href="404.html" class="dash-action"><i class="fas fa-credit-card"></i> Add Payment Method</a>
+              <a href="404.html" class="dash-action"><i class="fas fa-file-invoice"></i> View Invoices</a>
+            </div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Support Tickets</h3>
+            <a href="404.html" class="dash-link">New Ticket +</a>
+          </div>
+          <div class="dash-card-body">
+            <div class="ticket-list">
+              <div class="ticket-item">
+                <div class="ticket-info">
+                  <h4>Order #PP-2912 - Shipping Delay</h4>
+                  <p>Opened Jul 9, 2026</p>
+                </div>
+                <span class="badge-status processing">In Progress</span>
+              </div>
+              <div class="ticket-item">
+                <div class="ticket-info">
+                  <h4>Invoice Discrepancy - June</h4>
+                  <p>Opened Jul 3, 2026</p>
+                </div>
+                <span class="badge-status delivered">Resolved</span>
+              </div>
+              <div class="ticket-item">
+                <div class="ticket-info">
+                  <h4>Custom Design Approval</h4>
+                  <p>Opened Jun 28, 2026</p>
+                </div>
+                <span class="badge-status delivered">Closed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card dash-card-full">
+        <div class="dash-card-header">
+          <h3>Recent Activity</h3>
+          <a href="404.html" class="dash-link">View All &#8594;</a>
+        </div>
+        <div class="dash-card-body">
+          <div class="activity-list">
+            <div class="activity-item">
+              <div class="activity-icon green"><i class="fas fa-box-open"></i></div>
+              <div class="activity-info">
+                <h4>Order #PP-2847 Delivered</h4>
+                <p>Your Corrugated Boxes (500 pcs) have been delivered</p>
+              </div>
+              <span class="activity-time">Jul 8, 2026</span>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon orange"><i class="fas fa-file-invoice"></i></div>
+              <div class="activity-info">
+                <h4>Quote #QT-1042 Received</h4>
+                <p>New quote for Custom Corrugated Boxes is pending your review</p>
+              </div>
+              <span class="activity-time">Jul 8, 2026</span>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon blue"><i class="fas fa-truck"></i></div>
+              <div class="activity-info">
+                <h4>Order #PP-2912 Shipped</h4>
+                <p>Custom Mailers (200 pcs) shipped via UPS - Tracking: 1Z999AA10123456784</p>
+              </div>
+              <span class="activity-time">Jul 5, 2026</span>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon purple"><i class="fas fa-star"></i></div>
+              <div class="activity-info">
+                <h4>Item Added to Wishlist</h4>
+                <p>Bakery Boxes added to your wishlist</p>
+              </div>
+              <span class="activity-time">Jul 2, 2026</span>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon green"><i class="fas fa-dollar-sign"></i></div>
+              <div class="activity-info">
+                <h4>Payment Processed</h4>
+                <p>$849.00 charged to Visa ending in 4242 for Order #PP-2847</p>
+              </div>
+              <span class="activity-time">Jul 1, 2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Load user data from localStorage
+  (function() {
+    var userData = JSON.parse(localStorage.getItem('pps_user'));
+    if (userData) {
+      var fullName = userData.firstName + ' ' + userData.lastName;
+      document.querySelector('.dash-user-info h1').textContent = 'Welcome back, ' + fullName.trim();
+      document.querySelector('.dash-user-info p').innerHTML = userData.email + ' &bull; Member since 2025';
+      document.querySelector('.dash-avatar').textContent = userData.initials;
+      document.querySelector('.sidebar-user h4').textContent = fullName.trim();
+      document.querySelector('.sidebar-user p').textContent = userData.email;
+      document.querySelector('.sidebar-avatar').textContent = userData.initials;
+    }
+  })();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
